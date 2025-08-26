@@ -1,0 +1,9 @@
+{"servers": {"mongodb": {
+      "command": "bun",
+      "args": ["./src/index.ts"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "MONGODB_URI": "mongodb://localhost:27017",
+        "MONGODB_DEFAULT_DB": "myapp"
+      }
+    } }  }
